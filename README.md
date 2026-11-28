@@ -37,7 +37,7 @@ Built with **Tauri 2**, **React** and **TypeScript** (Rust backend).
 ### Run from source
 
 ```bash
-git clone https://github.com/<your-username>/island.git
+git clone https://github.com/<dev4vrth>/island.git
 cd island
 npm install
 npm run tauri dev
@@ -216,6 +216,3 @@ Before shipping your own build, change the bundle `identifier` in `src-tauri/tau
 
 Issues and pull requests are welcome. Please run `npm test` and `npm run build` before submitting.
 
-## License
-
-_No license has been chosen yet. Add a `LICENSE` file (for example MIT) and update this section before publishing._
